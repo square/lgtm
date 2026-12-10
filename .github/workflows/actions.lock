@@ -6,6 +6,8 @@ workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v2.8.0'
         - 'actions/setup-node@v1.4.6'
+    '.github/workflows/verify-actions-lock.yml':
+        - 'actions/checkout@v2.8.0'
         - 'github/gh-actions-lock@verify/v0.5.1'
 dependencies:
     'actions/checkout@v2.8.0':
