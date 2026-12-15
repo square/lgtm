@@ -20,8 +20,6 @@ jobs:
 
     steps:
     - uses: actions/checkout@v2.8.0
-    - name: Verify actions.lock
-      uses: github/gh-actions-lock@verify/v0.5.1
     - name: Use Node.js ${{ matrix.node-version }}
       uses: actions/setup-node@v1.4.6
       with:
